@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "name": "Zhouhe Lin",
+  "headline": "UX Research Intern",
+  "contact": "zhouhe.lin@example.org",
+  "summary": "I use interviews and observation to identify barriers in public services and test design changes with prototypes.",
+  "education": [
+    ["Clearbay University (MSc)", "Applied Psychology", "Sep 2024 – Jun 2026"],
+    ["Reedhill College (BA)", "Sociology", "Sep 2020 – Jun 2024"]
+  ],
+  "projects": [
+    ["Library Seat Booking", "Usability testing and prototyping", "Oct – Dec 2025", [
+      ["Observation", "Asked six new readers to book a seat for the next day on their phones. Four left after selecting a seat because they took the colour change as confirmation."],
+      ["Redesign", "Recordings showed the confirmation button was below the fold. Pinned it to the bottom of the screen, labelled selections as pending and displayed the seat number and check-in time after submission."],
+      ["Retest", "Five of six new participants booked a seat unaided on the revised prototype. The sixth struggled after changing dates, so I recommended preserving the selected floor."]
+    ]],
+    ["Campus Lost and Found", "Interviews and categorisation", "Apr – Jun 2025", [
+      ["Interviews", "Interviewed eight students about losing or finding items. Owners recalled locations first, while finders filed reports by item type."],
+      ["Card sorting", "Asked students to group 30 anonymised reports. Kept categories, added building and date filters to the design and mapped alternative names for the same locations."]
+    ]],
+    ["Book Club Registration", "Service research", "Nov 2024 – Jan 2025", [
+      ["Fieldwork", "Observed registration and check-in at three events. Readers offered a place from the waiting list had to ask how long it would be held."],
+      ["Handoff", "Mapped the waitlist and cancellation rules with organisers. Drafted messages that specified a reply deadline and explained what would happen if readers missed it."]
+    ]]
+  ],
+  "internship": ["Clearbay Student Services", "Research Assistant", "Jul – Sep 2025", [
+    ["Field research", "Grouped new students’ library card questions by preparation, application and collection. Worked with front desk staff to revise the guide."]
+  ]],
+  "skills": [
+    ["Research", "Semi-structured interviews, contextual observation, thematic coding and card sorting."],
+    ["Usability", "Task scripts, completion tracking, requests for help and navigation paths."],
+    ["Prototyping", "Figma wireframes, clickable prototypes, confirmation states and error flows."],
+    ["Analysis", "Excel pivot tables to distinguish participant counts from issue frequency."]
+  ]
+}

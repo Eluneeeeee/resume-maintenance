@@ -1,0 +1,17 @@
+# Private work and generated documents
+/private/
+/out/
+*.docx
+*.pdf
+*.json
+!examples/zh.json
+!examples/en.json
+*.png
+!examples/zh.png
+!examples/en.png
+*.env
+.env.*
+*.log
+.venv/
+__pycache__/
+.DS_Store
